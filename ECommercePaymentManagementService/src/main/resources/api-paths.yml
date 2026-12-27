@@ -1,0 +1,10 @@
+api:
+  payment:
+    base: /api/payments/v1
+    create: /create
+    get-by-id: /{id}
+    my-payments: /myPayments
+    by-order: /byOrder/{orderId}
+    get-all: /all
+    refund: /refund/{id}
+    cancel-by-order: /cancelByOrder/{orderId}
